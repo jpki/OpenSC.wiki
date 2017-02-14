@@ -2,8 +2,8 @@ SSLクライアント認証を動作確認したブラウザ一覧
 
 |確認|OS|ブラウザ|備考|
 |---|---|---|---|
-|✗|Windows 10|Microsoft Edge|証明書選択->PIN入力まではできたが接続不可|
-|✗|Windows 10|Internet Explorer 11|証明書選択->PIN入力まではできたが接続不可|
+|✔|Windows 10|Microsoft Edge|BaseCSP+OpenSC minidriver|
+|✗|Windows 10|Internet Explorer 11|なぜか接続できない。|
 |✔|Windows 10|Google Chrome 56|BaseCSP+OpenSC minidriver、カードアクセスにとても時間がかかる|
 |✔|Windows 10|Firefox 51|NSS|
 |✔|OS X El Capitan|Safari 10|tokend経由|
