@@ -6,6 +6,9 @@ SSLクライアント認証を動作確認したブラウザ一覧
 |✗|Windows 10|Internet Explorer 11|なぜか接続できない。|
 |✔|Windows 10|Google Chrome 56|BaseCSP+OpenSC minidriver、カードアクセスにとても時間がかかる|
 |✔|Windows 10|Firefox 51|NSS|
+|✗|Windows 8|Internet Explorer 11|わからん。。。|
+|✔|Windows 8|Google Chrome 59|minidriver|
+| |Windows 8|Firefox||
 |✗|OS X Sierra|Safari 10|tokend経由|
 |✔|OS X El Capitan|Safari 10|tokend経由|
 |✗|OS X El Capitan|Google Chrome 56|tokend経由|
