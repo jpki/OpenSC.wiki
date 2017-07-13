@@ -8,7 +8,7 @@ SSLクライアント認証を動作確認したブラウザ一覧
 |✔|Windows 10|Firefox 51|0.17.0-rc2|NSS|
 |✗|Windows 8|Internet Explorer 11|0.17.0-rc2|わからん。。。|
 |✔|Windows 8|Google Chrome 59|0.17.0-rc2|minidriver|
-| |Windows 8|Firefox|0.17.0-rc2||
+|✔|Windows 8|Firefox 54|0.17.0-rc2||
 |✗|OS X Sierra|Safari 10|0.17.0-rc2|tokend経由|
 |✔|OS X El Capitan|Safari 10||tokend経由|
 |✗|OS X El Capitan|Google Chrome 56||tokend経由|
