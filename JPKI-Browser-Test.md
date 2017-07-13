@@ -1,7 +1,7 @@
 SSLクライアント認証を動作確認したブラウザ一覧
 
 |動作|OS|ブラウザ|OpenSCのバージョン|備考|
-|---|---|---|---|
+|---|---|---|---|---|
 |✔|Windows 10|Microsoft Edge||BaseCSP+OpenSC minidriver|
 |✗|Windows 10|Internet Explorer 11||なぜか接続できない。|
 |✔|Windows 10|Google Chrome 56||BaseCSP+OpenSC minidriver、カードアクセスにとても時間がかかる|
